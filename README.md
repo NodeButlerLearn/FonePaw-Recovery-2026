@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **FonePaw Data Recovery** for Windows.
-
-<p align="center">
-  <a href="https://fonepawrecovery.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-FonePaw%20Data%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FonePaw Data Recovery">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **FonePaw Recovery** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[fonepawrecovery.agikol.xyz](https://fonepawrecovery.agikol.xyz/)** |
-| **Full URL** | `https://fonepawrecovery.agikol.xyz/` |
+| **Direct link** | **[Link](https://fonepawrecovery.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — fonepawrecovery.agikol.xyz](https://fonepawrecovery.agikol.xyz/)** (link above)
+1. Open **[Download](https://fonepawrecovery.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://fonepawrecovery.agikol.xyz/"><strong>⬇ Download FonePaw Data Recovery now</strong></a></p>
-
----
 
 ## About FonePaw Data Recovery
 
